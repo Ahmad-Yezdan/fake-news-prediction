@@ -1,0 +1,4 @@
+saved_bert_model/
+logs/
+results/
+*.zip
